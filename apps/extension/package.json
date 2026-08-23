@@ -1,0 +1,40 @@
+{
+  "name": "marketrank-extension",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "wxt",
+    "build": "wxt build",
+    "zip": "wxt zip",
+    "compile": "tsc --noEmit",
+    "lint": "eslint . --ext .ts,.tsx",
+    "format": "prettier --write \"src/**/*.{ts,tsx,css}\"",
+    "test": "vitest run --passWithNoTests"
+  },
+  "dependencies": {
+    "@marketrank/alibaba": "workspace:*",
+    "@marketrank/aliexpress": "workspace:*",
+    "@marketrank/amazon": "workspace:*",
+    "@marketrank/api-client": "workspace:*",
+    "@marketrank/ebay": "workspace:*",
+    "@marketrank/etsy": "workspace:*",
+    "@marketrank/marketplace-core": "workspace:*",
+    "@marketrank/seo-engine": "workspace:*",
+    "@marketrank/shared-ui": "workspace:*",
+    "@marketrank/types": "workspace:*",
+    "@marketrank/walmart": "workspace:*",
+    "dexie": "^4.0.1",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "zod": "^3.22.4",
+    "zustand": "^4.5.2"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "autoprefixer": "^10.5.4",
+    "tailwindcss": "^3.4.1",
+    "typescript": "^5.0.0",
+    "wxt": "^0.18.0"
+  }
+}
